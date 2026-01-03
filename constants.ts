@@ -1,14 +1,14 @@
-
 export const memories = [
-  { image: './assets/1.jpg', label: '🥰' },
-  { image: './assets/2.jpg', label: '🥰' },
-  { image: './assets/3.jpg', label: '🥰' },
-  { image: './assets/4.jpg', label: '🥰' },
-  { image: './assets/5.jpg', label: '🥰' },
-  { image: './assets/6.jpg', label: '🥰' },
-  { image: './assets/7.jpg', label: '🥰' },
-  { image: './assets/8.jpg', label: '🥰' },
+  { image: `${import.meta.env.BASE_URL}img/1.jpg`, label: '🥰' },
+  { image: `${import.meta.env.BASE_URL}img/2.jpg`, label: '🥰' },
+  { image: `${import.meta.env.BASE_URL}img/3.jpg`, label: '🥰' },
+  { image: `${import.meta.env.BASE_URL}img/4.jpg`, label: '🥰' },
+  { image: `${import.meta.env.BASE_URL}img/5.jpg`, label: '🥰' },
+  { image: `${import.meta.env.BASE_URL}img/6.jpg`, label: '🥰' },
+  { image: `${import.meta.env.BASE_URL}img/7.jpg`, label: '🥰' },
+  { image: `${import.meta.env.BASE_URL}img/8.jpg`, label: '🥰' },
 ];
+
 
 export const wishes = [
   {
